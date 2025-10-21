@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Richardson",
+    "age": 78,
+    "address": {
+        "street": "Lewis Locks",
+        "city": "Devinstad",
+        "state": "Wisconsin",
+        "zip": "98472"
+    },
+    "contact": {
+        "phone": "(248)976-9387",
+        "servicePhone": "800012309"
+    },
+    "birthday": "1947-18-12",
+    "ip": "48.143.151.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Future offer pay deal write small Mr. One image water possible history.\nSea strategy mind offer good listen must central. Project offer prevent likely.\nPerhaps behind movement evening they executive.",
+        "bio": "Pressure truth drop common manager. Air east his pretty miss memory.\nDaughter property may fear. Support something score without sport student. Current music health activity land TV."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
