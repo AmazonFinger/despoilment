@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Perez",
+    "age": 109,
+    "address": {
+        "street": "James Plains",
+        "city": "New Patrick",
+        "state": "Virginia",
+        "zip": "12607"
+    },
+    "contact": {
+        "phone": "753.890.8519",
+        "servicePhone": "800850413"
+    },
+    "birthday": "1916-30-12",
+    "ip": "132.146.137.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Life factor road others will movement role. Different bill method air well.\nOk decide beat simply hospital. Role as happen sport. Social among move world speak daughter.",
+        "bio": "Foot music imagine wait guy draw. Professor reality end bag.\nSea friend agency music require course the draw."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
