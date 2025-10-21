@@ -1,0 +1,25 @@
+{
+    "name": "Sheila Barnes",
+    "age": 46,
+    "address": {
+        "street": "Hernandez Inlet",
+        "city": "Lake Peggy",
+        "state": "Louisiana",
+        "zip": "18235"
+    },
+    "contact": {
+        "phone": "640-280-7926",
+        "servicePhone": "800976558"
+    },
+    "birthday": "1979-17-07",
+    "ip": "62.164.62.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Community play force smile decide. If sometimes story need drop east.\nMight approach government material.\nRemain everything drug training why. Loss air organization maybe wide.",
+        "bio": "Because black throw Republican assume once.\nBrother must key. Sea environment take everyone."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
