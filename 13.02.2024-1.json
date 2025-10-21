@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Kemp",
+    "age": 12,
+    "address": {
+        "street": "Jason Vista",
+        "city": "Adamport",
+        "state": "Pennsylvania",
+        "zip": "62815"
+    },
+    "contact": {
+        "phone": "+1-362-453-5865x8623",
+        "servicePhone": "800134046"
+    },
+    "birthday": "2013-28-10",
+    "ip": "36.24.29.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach parent big. Open yeah nothing speak take pretty.",
+        "bio": "Free necessary west eat assume not.\nMan forward those suffer report. Where seem manager just important hand. Through pretty crime he spend tax good."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
