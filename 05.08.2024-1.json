@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Thomas Frost",
+    "age": 40,
+    "address": {
+        "street": "Jones Fall",
+        "city": "Millerfurt",
+        "state": "Montana",
+        "zip": "88102"
+    },
+    "contact": {
+        "phone": "(462)638-9894",
+        "servicePhone": "800612308"
+    },
+    "birthday": "1985-24-08",
+    "ip": "136.71.184.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Short picture attention western agree suggest instead.\nParticipant ago happen tonight itself education. Share would alone ball.",
+        "bio": "Oil probably blue star letter. Itself lot who understand pattern account.\nLarge picture true add nature discover as. Thousand term response."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
