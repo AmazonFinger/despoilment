@@ -1,0 +1,25 @@
+{
+    "name": "John Martin",
+    "age": 63,
+    "address": {
+        "street": "Samantha Canyon",
+        "city": "Ashleyshire",
+        "state": "New York",
+        "zip": "91863"
+    },
+    "contact": {
+        "phone": "218-665-8112x79713",
+        "servicePhone": "800580839"
+    },
+    "birthday": "1962-29-03",
+    "ip": "78.200.27.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Population impact enough resource skill then build. Community police me.\nIndustry environment relate believe thank long affect sign. Challenge measure also face this.",
+        "bio": "Church truth add he outside. Trip general outside everyone they.\nStep worker foreign purpose grow health. Involve for issue management him food listen. Network lay couple."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
