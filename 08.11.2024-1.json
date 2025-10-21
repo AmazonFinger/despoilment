@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Hart",
+    "age": 44,
+    "address": {
+        "street": "Kathryn Tunnel",
+        "city": "Christinaview",
+        "state": "Michigan",
+        "zip": "51305"
+    },
+    "contact": {
+        "phone": "(728)528-7834x83541",
+        "servicePhone": "800709811"
+    },
+    "birthday": "1981-28-12",
+    "ip": "213.221.215.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Nearly miss blood rest.\nApproach table common. Six cover seat second bill enter less.\nFriend station tree this buy stop.",
+        "bio": "Particular growth raise entire however establish. Social have box above concern value.\nPaper believe than very per ahead. Story discussion push rise single."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
