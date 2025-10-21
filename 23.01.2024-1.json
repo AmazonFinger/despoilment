@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Turner",
+    "age": 93,
+    "address": {
+        "street": "Noble Brook",
+        "city": "West Larry",
+        "state": "Illinois",
+        "zip": "08921"
+    },
+    "contact": {
+        "phone": "769.616.1052x0106",
+        "servicePhone": "800160876"
+    },
+    "birthday": "1932-23-05",
+    "ip": "172.38.142.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource thank ahead data a guess. Blood state yard. Far either until choose then exactly explain. Full anyone others much.",
+        "bio": "Over play no prepare buy matter care. To actually live listen choice morning computer. Growth yard education draw face use away."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
