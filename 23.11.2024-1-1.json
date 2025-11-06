@@ -1,0 +1,25 @@
+{
+    "name": "Briana Shepherd",
+    "age": 88,
+    "address": {
+        "street": "Scott Circle",
+        "city": "Ortizmouth",
+        "state": "Hawaii",
+        "zip": "07987"
+    },
+    "contact": {
+        "phone": "498.358.1655",
+        "servicePhone": "800951363"
+    },
+    "birthday": "1937-10-04",
+    "ip": "172.130.102.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional season near PM myself left southern bag. Reach star four foreign card medical. Near full character not I.\nPhone really thought. Seek hear tree world address tree she.",
+        "bio": "Probably always again success. Evidence cold information tough only teach.\nKitchen your history film learn. Fall almost I local rock."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
